@@ -4,6 +4,12 @@ A web version of the Kakuro number puzzle, built with ASP.NET Web Forms on .NET 
 
 In Kakuro, each white cell takes a digit from 1 to 9. Each clue gives the sum of the run of cells to its right or below it, and a run can't repeat a digit.
 
+## Team
+
+- [@ALPHVMANE](https://github.com/ALPHVMANE)
+- [@Chadi-F](https://github.com/Chadi-F)
+- [@Jeffrey55661](https://github.com/Jeffrey55661)
+
 ## Features
 
 - **Accounts:** register, log in and view your profile.
